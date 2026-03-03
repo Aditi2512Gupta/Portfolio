@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Aditi's Portfolio</title>
+    <link rel="icon" href="Image/engineer.ico" />
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dark-mode.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arizonia&family=Montserrat:wght@400;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.4.1/css/all.css"
+    />
+  </head>
+
+  <body class="container-fluid body_section">
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <a class="navbar-brand brand-name" href="#">Aditi Gupta</a>
+
+        <div class="collapse navbar-collapse">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a class="nav-link headerachor" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link headerachor" href="education.html"
+                >Education</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link headerachor" href="skill.html">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link headerachor" href="project.html">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link headerachor" href="contact.html"
+                >Contact Me</a
+              >
+            </li>
+            <li>
+              <iframe
+                id="toggle-iframe"
+                onload="onIframeLoad()"
+                src="toggle.html"
+              ></iframe>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <section id="Home">
+      <div class="row column1">
+        <div class="col-lg-6 col-md-6 first-image">
+          <img class="boyimage" src="Image/20200630_162659.gif" alt="" />
+        </div>
+
+        <div class="col-lg-6 section-1">
+          <h1 class="Hello">
+            Hello All! I'm Aditi <span class="wave">👋</span>
+          </h1>
+
+          <p>
+            A passionate Computer Science student at KIET Group of Institutions.
+            I enjoy solving problems using Data Structures & Algorithms and
+            building responsive web applications. I am focused on strengthening
+            my core programming skills and developing scalable technical
+            solutions.
+          </p>
+
+          <div class="social_media_icon">
+            <a
+              class="btn"
+              href="https://www.linkedin.com/in/aditi-gupta-b8b49b329"
+              target="_blank"
+            >
+              <i class="fab fa-linkedin"></i>
+            </a>
+
+            <a
+              class="btn"
+              href="https://github.com/Aditi2512Gupta"
+              target="_blank"
+            >
+              <i class="fab fa-github"></i>
+            </a>
+
+            <a
+              class="btn"
+              href="mailto:aditi251gupta@gmail.com"
+              target="_blank"
+            >
+              <i class="fab fa-google"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="Image-boy col-lg-6">
+          <img class="boy" src="Image/Boy-image.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section id="Whatido">
+      <h1>What I Do ?</h1>
+
+      <div class="row feature-1">
+        <div class="col-lg-6 col-md-6 Feature-first-image">
+          <img class="Feature-svg-image" src="Image/Core.png" alt="" />
+        </div>
+        <div class="col-lg-6 col-md-6">
+          <h1 class="Feature-Heading">Core Programming</h1>
+          <ul class="dev-icon">
+            <li><i class="fas fa-code fa-5x"></i></li>
+          </ul>
+
+          <div class="Data-Analytic">
+            <p class="Features-paragraph">
+              💥 Strong foundation in Java programming.
+            </p>
+            <p class="Features-paragraph">
+              💥 Focused on writing efficient and clean code to solve real-world
+              computational problems.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row feature-2">
+        <div class="col-lg-6 col-md-6 feature-web">
+          <h1 class="Feature-Heading">Web Development</h1>
+          <ul class="dev-icon">
+            <li><i class="fab fa-html5 fa-5x" style="color: #e34f26"></i></li>
+            <li>
+              <i class="fab fa-css3-alt fa-5x" style="color: #1572b6"></i>
+            </li>
+            <li>
+              <i class="fab fa-js-square fa-5x" style="color: #f7df1e"></i>
+            </li>
+          </ul>
+
+          <div class="Data-Analytic">
+            <p class="Features-paragraph">
+              💥 Building responsive frontend websites using HTML, CSS and
+              JavaScript.
+            </p>
+            <p class="Features-paragraph">
+              💥 Developed a multi-page travel agency website with interactive
+              features.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-6 col-md-6 Feature-second-image">
+          <img class="Feature-svg-image" src="Image/website.svg" alt="" />
+        </div>
+      </div>
+
+      <div class="row feature-3">
+        <div class="col-lg-6 col-md-6 Feature-third-image">
+          <img class="Feature-svg-image-3" src="Image/Coding.svg" alt="" />
+        </div>
+        <div class="col-lg-6 col-md-6 feature-coding">
+          <h1 class="Feature-Heading">
+            Data Structures and Algorithms
+          </h1>
+          <ul class="dev-icon">
+            <li><i class="fas fa-laptop-code fa-4x"></i></li>
+          </ul>
+
+          <div class="Data-Analytic">
+            <p class="Features-paragraph">
+              💥 Practicing Trees, Linked Lists, Stacks, Backtracking, Bit Manipulation.
+            </p>
+            <p class="Features-paragraph">
+              💥 Implemented Sorting Algorithm, Searching Algorithms, Greedy Algorithms, Divide and Conquer, Dynamic Programming.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Made with ❤️ by Aditi Gupta
+    </footer>
+
+    <script src="dark-mode.js"></script>
+  </body>
+</html>
